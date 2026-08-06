@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitacion de Futbol</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="invite-shell" aria-live="polite">
+        <button class="letter" id="openLetter" type="button" aria-label="Abrir invitacion">
+          <span class="letter-flap"></span>
+          <span class="letter-paper"></span>
+          <span class="letter-body">
+            <span class="ball" aria-hidden="true">⚽</span>
+            <span class="letter-title">Tienes una carta</span>
+            <span class="letter-subtitle">Click para abrir</span>
+          </span>
+        </button>
+
+        <span class="paper-plane" id="paperPlane" aria-hidden="true">
+          <span class="plane-wing plane-wing-main"></span>
+          <span class="plane-wing plane-wing-small"></span>
+        </span>
+
+        <article class="invitation hidden" id="invitation">
+          <div class="field-lines" aria-hidden="true"></div>
+          <p class="eyebrow">Reto en la cancha</p>
+          <h1 id="title">Invitacion de futbol</h1>
+          <p class="message" id="message">
+            Estas invitado a jugar un partido con la banda.
+          </p>
+
+          <dl class="details">
+            <div>
+              <dt>Fecha</dt>
+              <dd id="dateText">Viernes</dd>
+            </div>
+            <div>
+              <dt>Hora</dt>
+              <dd id="timeText">10:00 AM</dd>
+            </div>
+            <div>
+              <dt>Lugar</dt>
+              <dd id="placeText">La Candelaria</dd>
+            </div>
+          </dl>
+
+          <div class="actions">
+            <button class="btn btn-primary" id="acceptBtn" type="button">Aceptar</button>
+            <button class="btn btn-secondary" id="rejectBtn" type="button">Rechazar</button>
+          </div>
+
+          <p class="response" id="responseText"></p>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
